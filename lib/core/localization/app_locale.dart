@@ -29,6 +29,7 @@ const supportedAppLanguages = <AppLanguage>[
   AppLanguage('ja', '日本語'),
   AppLanguage('ko', '한국어'),
   AppLanguage('zh', '中文'),
+    AppLanguage('fa', '\u0641\u0627\u0631\u0633\u06cc'),
 ];
 
 /// Parses a stored language code. `null`, `system` and unknown codes mean
